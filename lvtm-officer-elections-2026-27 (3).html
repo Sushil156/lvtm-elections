@@ -1,0 +1,1707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LVTM Officer Elections 2026–27 · Lead. Serve. Grow.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Anton&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ink: #1a1410;
+    --ink-soft: #4a3f37;
+    --paper: #f5efe4;
+    --paper-warm: #ebe2d2;
+    --maroon: #7a1f2b;
+    --maroon-deep: #5a141d;
+    --gold: #b8924a;
+    --gold-soft: #d9b771;
+    --pop: #ff5b3a;        /* punch coral */
+    --pop-deep: #e8421f;
+    --rule: rgba(26, 20, 16, 0.15);
+    --shadow-stamp: 6px 6px 0 var(--ink);
+    --shadow-stamp-pop: 6px 6px 0 var(--pop);
+    --shadow-soft: 0 1px 2px rgba(26, 20, 16, 0.04), 0 8px 32px rgba(26, 20, 16, 0.06);
+    --serif: "Fraunces", "Times New Roman", serif;
+    --sans: "Bricolage Grotesque", -apple-system, system-ui, sans-serif;
+    --display: "Anton", "Bricolage Grotesque", sans-serif;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    background-image:
+      radial-gradient(ellipse 800px 400px at 80% -10%, rgba(184, 146, 74, 0.18), transparent),
+      radial-gradient(ellipse 600px 300px at -10% 30%, rgba(255, 91, 58, 0.08), transparent);
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.4;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.4 0 0 0 0 0.3 0 0 0 0 0.2 0 0 0 0.06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    z-index: 1;
+  }
+
+  .container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 32px;
+    position: relative;
+    z-index: 2;
+  }
+
+  /* ───────── Top bar ───────── */
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 0;
+    border-bottom: 2px solid var(--ink);
+  }
+  .brand {
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .brand-mark {
+    width: 38px; height: 38px;
+    border-radius: 50%;
+    background: var(--maroon);
+    color: var(--gold-soft);
+    display: grid;
+    place-items: center;
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: 16px;
+    font-style: italic;
+    border: 2px solid var(--ink);
+  }
+  .topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+  .topbar-meta {
+    font-family: var(--display);
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink);
+  }
+  .live-dot {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  .live-dot::before {
+    content: "";
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--pop);
+    animation: blink 1.6s ease-in-out infinite;
+  }
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+
+  /* ───────── Hero ───────── */
+  .hero {
+    padding: 60px 0 40px;
+    position: relative;
+  }
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+  }
+  .hero-eyebrow .star { color: var(--pop); font-size: 14px; }
+
+  h1.headline {
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(72px, 14vw, 200px);
+    line-height: 0.88;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+  }
+  h1.headline .line {
+    display: block;
+    position: relative;
+  }
+  h1.headline .line-1 { color: var(--ink); }
+  h1.headline .line-2 {
+    color: var(--maroon);
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 600;
+    font-variation-settings: "opsz" 144, "SOFT" 80, "WONK" 1;
+    text-transform: none;
+    padding-left: 0.4em;
+  }
+  h1.headline .line-3 {
+    color: var(--paper);
+    -webkit-text-stroke: 2px var(--ink);
+    text-stroke: 2px var(--ink);
+  }
+  h1.headline .line-3 .dot {
+    display: inline-block;
+    width: 0.18em;
+    height: 0.18em;
+    background: var(--pop);
+    border-radius: 50%;
+    margin: 0 0.08em 0.18em;
+    -webkit-text-stroke: 0;
+    vertical-align: middle;
+  }
+
+  /* Sticker badge */
+  .sticker {
+    position: absolute;
+    top: 80px;
+    right: 40px;
+    width: 160px;
+    height: 160px;
+    background: var(--pop);
+    color: var(--paper);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    font-family: var(--display);
+    font-size: 16px;
+    line-height: 1.05;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    transform: rotate(-12deg);
+    border: 3px solid var(--ink);
+    box-shadow: var(--shadow-stamp);
+    animation: wiggle 4s ease-in-out infinite;
+    z-index: 5;
+  }
+  .sticker span {
+    display: block;
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 600;
+    font-size: 22px;
+    color: var(--ink);
+    text-transform: none;
+    margin-top: 4px;
+  }
+  @keyframes wiggle {
+    0%, 100% { transform: rotate(-12deg); }
+    50% { transform: rotate(-8deg) scale(1.03); }
+  }
+  @media (max-width: 880px) {
+    .sticker { width: 110px; height: 110px; font-size: 11px; top: 20px; right: 0; }
+    .sticker span { font-size: 16px; }
+  }
+
+  .lede {
+    font-family: var(--serif);
+    font-size: clamp(20px, 2.4vw, 28px);
+    line-height: 1.35;
+    color: var(--ink);
+    max-width: 720px;
+    margin-bottom: 40px;
+    font-weight: 400;
+    font-variation-settings: "opsz" 36;
+  }
+  .lede strong {
+    background: var(--gold-soft);
+    padding: 0 6px;
+    font-weight: 600;
+    font-style: italic;
+  }
+
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 32px;
+    font-family: var(--sans);
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 999px;
+    border: 2px solid var(--ink);
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    letter-spacing: -0.005em;
+    background: var(--paper);
+    color: var(--ink);
+  }
+  .btn-primary {
+    background: var(--pop);
+    color: var(--ink);
+    box-shadow: var(--shadow-stamp);
+  }
+  .btn-primary:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 9px 9px 0 var(--ink);
+  }
+  .btn-primary:active {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 var(--ink);
+  }
+  .btn-ghost {
+    background: var(--paper);
+    box-shadow: var(--shadow-stamp);
+  }
+  .btn-ghost:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 9px 9px 0 var(--ink);
+  }
+  .btn-ghost:active {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 var(--ink);
+  }
+  .btn .arrow { transition: transform 0.15s ease; font-weight: 800; }
+  .btn:hover .arrow { transform: translateX(4px); }
+
+  /* ───────── Marquee ───────── */
+  .marquee {
+    overflow: hidden;
+    border-top: 2px solid var(--ink);
+    border-bottom: 2px solid var(--ink);
+    background: var(--ink);
+    color: var(--paper);
+    padding: 16px 0;
+    margin: 50px 0 0;
+    transform: rotate(-1.5deg);
+    margin-left: -3vw;
+    margin-right: -3vw;
+    width: 106vw;
+  }
+  .marquee-track {
+    display: flex;
+    gap: 40px;
+    white-space: nowrap;
+    animation: scroll 30s linear infinite;
+    font-family: var(--display);
+    font-size: 32px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    align-items: center;
+  }
+  .marquee-track span:nth-child(odd) { color: var(--gold-soft); }
+  .marquee-track span:nth-child(even) { color: var(--paper); }
+  .marquee-track .star {
+    color: var(--pop);
+    font-size: 28px;
+  }
+  @keyframes scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  /* ───────── Section common ───────── */
+  section { padding: 100px 0; position: relative; }
+  .section-eyebrow {
+    display: inline-block;
+    font-family: var(--display);
+    font-size: 13px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 5px 14px;
+    border-radius: 6px;
+    margin-bottom: 24px;
+  }
+  .section-title {
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(48px, 7vw, 96px);
+    line-height: 0.94;
+    letter-spacing: -0.015em;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    max-width: 900px;
+  }
+  .section-title em {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 600;
+    color: var(--maroon);
+    text-transform: none;
+    font-variation-settings: "opsz" 144, "SOFT" 60, "WONK" 1;
+  }
+
+  /* ───────── Why serve ───────── */
+  .why { background: linear-gradient(180deg, transparent, rgba(184, 146, 74, 0.1)); }
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-top: 48px;
+  }
+  .why-card {
+    background: var(--paper);
+    border: 2px solid var(--ink);
+    padding: 36px 32px;
+    border-radius: 4px;
+    box-shadow: var(--shadow-stamp);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    position: relative;
+  }
+  .why-card:hover {
+    transform: translate(-3px, -3px) rotate(-0.5deg);
+    box-shadow: 10px 10px 0 var(--ink);
+  }
+  .why-card:nth-child(1) { background: var(--paper); }
+  .why-card:nth-child(2) { background: var(--gold-soft); }
+  .why-card:nth-child(3) { background: var(--paper); }
+  .why-card .num {
+    font-family: var(--display);
+    font-size: 80px;
+    line-height: 0.85;
+    color: var(--maroon);
+    margin-bottom: 14px;
+    display: inline-block;
+    border-bottom: 4px solid var(--ink);
+    padding-bottom: 6px;
+    padding-right: 6px;
+  }
+  .why-card:nth-child(2) .num { color: var(--ink); }
+  .why-card h3 {
+    font-family: var(--display);
+    font-size: 28px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    line-height: 1;
+    letter-spacing: -0.005em;
+  }
+  .why-card p {
+    color: var(--ink);
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  /* ───────── Roles ───────── */
+  .roles-intro {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 60px;
+    align-items: end;
+    margin-bottom: 56px;
+  }
+  @media (max-width: 800px) { .roles-intro { grid-template-columns: 1fr; gap: 24px; } }
+  .roles-intro p {
+    font-size: 18px;
+    color: var(--ink);
+    max-width: 480px;
+    line-height: 1.55;
+  }
+  .roles-intro p strong { background: var(--pop); padding: 1px 6px; color: var(--paper); }
+
+  .role-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  @media (max-width: 800px) { .role-grid { grid-template-columns: 1fr; } }
+
+  .role {
+    background: var(--paper);
+    border: 2px solid var(--ink);
+    padding: 32px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 4px 4px 0 var(--ink);
+    position: relative;
+    border-radius: 4px;
+  }
+  .role:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 7px 7px 0 var(--ink);
+  }
+  .role:nth-child(odd):hover { transform: translate(-2px, -2px) rotate(-0.4deg); }
+  .role:nth-child(even):hover { transform: translate(-2px, -2px) rotate(0.4deg); }
+
+  .role-num {
+    font-family: var(--display);
+    font-size: 56px;
+    line-height: 1;
+    color: var(--maroon);
+    position: absolute;
+    top: 24px;
+    right: 28px;
+    opacity: 0.95;
+  }
+  .role-head {
+    margin-right: 80px;
+  }
+  .role-title {
+    font-family: var(--display);
+    font-size: 32px;
+    text-transform: uppercase;
+    letter-spacing: -0.005em;
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .role-rank {
+    display: inline-block;
+    font-family: var(--display);
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+  }
+  .role-tagline {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 500;
+    color: var(--maroon);
+    font-size: 17px;
+    line-height: 1.35;
+    margin-bottom: 12px;
+    font-variation-settings: "opsz" 36, "WONK" 1;
+  }
+  .role-summary {
+    color: var(--ink);
+    font-size: 15px;
+    line-height: 1.55;
+  }
+  .role-details {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+  }
+  .role.open .role-details {
+    max-height: 700px;
+  }
+  .role-details-inner {
+    padding-top: 18px;
+    border-top: 2px dashed var(--ink);
+    margin-top: 14px;
+  }
+  .role-details h4 {
+    font-family: var(--display);
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--maroon);
+    margin: 16px 0 8px;
+  }
+  .role-details ul { list-style: none; padding: 0; }
+  .role-details li {
+    font-size: 14px;
+    color: var(--ink);
+    padding: 5px 0 5px 22px;
+    position: relative;
+    line-height: 1.5;
+  }
+  .role-details li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: var(--pop);
+    font-weight: 800;
+  }
+  .role-toggle {
+    margin-top: 14px;
+    font-size: 13px;
+    color: var(--maroon);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .role-toggle .plus { transition: transform 0.3s ease; display: inline-block; font-size: 16px; }
+  .role.open .role-toggle .plus { transform: rotate(45deg); }
+
+  /* ───────── Eligibility ───────── */
+  .eligibility {
+    background: var(--ink);
+    color: var(--paper);
+    border: 2px solid var(--ink);
+    border-radius: 8px;
+    padding: 56px 56px;
+    margin: 40px 0;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 48px;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--shadow-stamp);
+  }
+  .eligibility::before {
+    content: "";
+    position: absolute;
+    top: -50%; right: -10%;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(255, 91, 58, 0.25), transparent 60%);
+    pointer-events: none;
+  }
+  @media (max-width: 800px) {
+    .eligibility { grid-template-columns: 1fr; padding: 40px 28px; gap: 24px; }
+  }
+  .eligibility-num {
+    font-family: var(--display);
+    font-size: 140px;
+    color: var(--pop);
+    line-height: 0.85;
+    text-align: center;
+  }
+  .eligibility-num .small {
+    display: block;
+    font-size: 18px;
+    color: var(--gold-soft);
+    letter-spacing: 0.2em;
+    margin-top: 4px;
+  }
+  .eligibility h3 {
+    font-family: var(--display);
+    font-size: 36px;
+    line-height: 1;
+    margin-bottom: 12px;
+    letter-spacing: -0.005em;
+    text-transform: uppercase;
+  }
+  .eligibility p {
+    color: rgba(245, 239, 228, 0.85);
+    font-size: 16px;
+    max-width: 520px;
+    line-height: 1.55;
+  }
+  .eligibility p strong { color: var(--pop); }
+
+  /* ───────── Form ───────── */
+  .form-section {
+    background: var(--paper-warm);
+    margin: 0 -32px;
+    padding-left: 32px;
+    padding-right: 32px;
+    position: relative;
+    border-top: 2px solid var(--ink);
+    border-bottom: 2px solid var(--ink);
+    overflow: hidden;
+  }
+  .form-section::before {
+    content: "★";
+    position: absolute;
+    top: 60px;
+    left: 8%;
+    font-size: 220px;
+    color: var(--gold-soft);
+    opacity: 0.4;
+    pointer-events: none;
+    line-height: 1;
+    font-family: var(--display);
+  }
+  .form-section::after {
+    content: "★";
+    position: absolute;
+    bottom: 60px;
+    right: 6%;
+    font-size: 180px;
+    color: var(--pop);
+    opacity: 0.3;
+    pointer-events: none;
+    line-height: 1;
+    font-family: var(--display);
+    transform: rotate(20deg);
+  }
+  .form-wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    background: var(--paper);
+    padding: 56px;
+    border: 2px solid var(--ink);
+    border-radius: 8px;
+    box-shadow: 8px 8px 0 var(--ink);
+    position: relative;
+    z-index: 2;
+  }
+  @media (max-width: 600px) {
+    .form-wrap { padding: 36px 24px; }
+  }
+  .form-stamp {
+    position: absolute;
+    top: -28px;
+    right: -28px;
+    background: var(--pop);
+    color: var(--paper);
+    font-family: var(--display);
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    padding: 14px 20px;
+    border: 2px solid var(--ink);
+    border-radius: 999px;
+    transform: rotate(8deg);
+    box-shadow: 4px 4px 0 var(--ink);
+    z-index: 3;
+  }
+  @media (max-width: 600px) {
+    .form-stamp { top: -16px; right: -8px; font-size: 11px; padding: 10px 14px; }
+  }
+  .form-wrap h2 {
+    font-family: var(--display);
+    font-size: clamp(40px, 6vw, 72px);
+    font-weight: 400;
+    line-height: 0.92;
+    letter-spacing: -0.01em;
+    margin-bottom: 14px;
+    text-transform: uppercase;
+  }
+  .form-wrap h2 em {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 600;
+    color: var(--maroon);
+    text-transform: none;
+    font-variation-settings: "opsz" 144, "SOFT" 60, "WONK" 1;
+  }
+  .form-wrap > p.intro {
+    color: var(--ink);
+    margin-bottom: 32px;
+    font-size: 16px;
+  }
+  .field { margin-bottom: 22px; }
+  .field label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    letter-spacing: -0.005em;
+    color: var(--ink);
+    font-family: var(--sans);
+  }
+  .field label .req { color: var(--pop); }
+  .field .hint {
+    font-size: 12px;
+    color: var(--ink-soft);
+    margin-bottom: 8px;
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: 0;
+    font-family: var(--sans);
+  }
+  .field input[type="text"],
+  .field input[type="email"],
+  .field textarea,
+  .field select {
+    width: 100%;
+    padding: 14px 16px;
+    font-family: var(--sans);
+    font-size: 15px;
+    color: var(--ink);
+    background: var(--paper);
+    border: 2px solid var(--ink);
+    border-radius: 6px;
+    transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
+  }
+  .field input:focus,
+  .field textarea:focus,
+  .field select:focus {
+    outline: none;
+    background: #fff;
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0 var(--ink);
+  }
+  .field textarea {
+    min-height: 110px;
+    resize: vertical;
+    line-height: 1.5;
+  }
+  .role-checks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  @media (max-width: 480px) { .role-checks { grid-template-columns: 1fr; } }
+  .role-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    border: 2px solid var(--ink);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    background: var(--paper);
+    font-weight: 500;
+  }
+  .role-check:hover {
+    background: var(--gold-soft);
+  }
+  .role-check input { accent-color: var(--maroon); width: 16px; height: 16px; }
+  .role-check.selected {
+    background: var(--maroon);
+    color: var(--paper);
+  }
+  .role-check.selected input { accent-color: var(--gold-soft); }
+  .role-check span { font-size: 14px; }
+
+  .form-actions {
+    margin-top: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .form-actions .privacy {
+    font-size: 12px;
+    color: var(--ink-soft);
+    max-width: 320px;
+    line-height: 1.45;
+  }
+
+  .success {
+    display: none;
+    text-align: center;
+    padding: 24px 0;
+  }
+  .success.show { display: block; }
+  .success-mark {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: var(--pop);
+    color: var(--paper);
+    margin: 0 auto 24px;
+    display: grid;
+    place-items: center;
+    font-size: 40px;
+    border: 3px solid var(--ink);
+    box-shadow: 4px 4px 0 var(--ink);
+    animation: pop 0.4s ease;
+  }
+  @keyframes pop {
+    0% { transform: scale(0.5); opacity: 0; }
+    60% { transform: scale(1.1); }
+    100% { transform: scale(1); opacity: 1; }
+  }
+  .success h3 {
+    font-family: var(--display);
+    font-size: 40px;
+    margin-bottom: 14px;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+  }
+  .success p { color: var(--ink); max-width: 440px; margin: 0 auto; font-size: 16px; }
+
+  /* ───────── Footer ───────── */
+  footer {
+    border-top: 2px solid var(--ink);
+    padding: 48px 0;
+    color: var(--ink);
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  footer a {
+    color: var(--maroon);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--maroon);
+    font-weight: 600;
+  }
+  .footer-quote {
+    font-family: var(--serif);
+    font-style: italic;
+    color: var(--ink);
+    max-width: 480px;
+    font-size: 16px;
+    font-variation-settings: "opsz" 36, "WONK" 1;
+  }
+  .footer-quote::before { content: "\201C"; color: var(--maroon); margin-right: 4px; }
+  .footer-quote::after { content: "\201D"; color: var(--maroon); margin-left: 4px; }
+
+  /* ───────── Admin ───────── */
+  .admin-fab {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--ink);
+    color: var(--paper);
+    border: 2px solid var(--ink);
+    cursor: pointer;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 18px;
+    z-index: 100;
+    opacity: 0.4;
+    transition: opacity 0.2s;
+    box-shadow: var(--shadow-soft);
+  }
+  .admin-fab:hover { opacity: 1; }
+
+  .admin-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(26, 20, 16, 0.7);
+    z-index: 200;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    overflow-y: auto;
+    padding: 40px 20px;
+  }
+  .admin-modal.show { display: block; }
+  .admin-card {
+    background: var(--paper);
+    max-width: 980px;
+    margin: 0 auto;
+    border-radius: 8px;
+    padding: 32px;
+    border: 2px solid var(--ink);
+    box-shadow: 6px 6px 0 var(--ink);
+  }
+  .admin-card h2 {
+    font-family: var(--display);
+    font-size: 32px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+  }
+  .admin-card .muted { color: var(--ink-soft); font-size: 14px; margin-bottom: 24px; }
+  .admin-toolbar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+  }
+  .admin-toolbar .btn { padding: 10px 18px; font-size: 13px; box-shadow: 2px 2px 0 var(--ink); }
+  .admin-empty {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--ink-soft);
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 18px;
+  }
+  .nom-list { display: flex; flex-direction: column; gap: 12px; }
+  .nom {
+    border: 2px solid var(--ink);
+    border-radius: 6px;
+    padding: 18px 20px;
+    background: var(--paper-warm);
+  }
+  .nom-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+  }
+  .nom-name { font-family: var(--display); font-size: 22px; text-transform: uppercase; }
+  .nom-meta { font-size: 12px; color: var(--ink-soft); }
+  .nom-roles { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+  .nom-role-tag {
+    background: var(--maroon);
+    color: var(--paper);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .nom p { font-size: 14px; color: var(--ink); margin-top: 6px; line-height: 1.5; }
+  .nom-row { margin-top: 6px; font-size: 13px; }
+  .nom-row strong { color: var(--ink); font-weight: 700; }
+  .nom-delete {
+    background: none;
+    border: none;
+    color: var(--ink-soft);
+    cursor: pointer;
+    font-size: 12px;
+    text-decoration: underline;
+    padding: 4px 0;
+  }
+  .nom-delete:hover { color: var(--pop-deep); }
+
+  .admin-gate {
+    max-width: 380px;
+    margin: 80px auto;
+    background: var(--paper);
+    border-radius: 8px;
+    padding: 40px 32px;
+    border: 2px solid var(--ink);
+    text-align: center;
+    box-shadow: 6px 6px 0 var(--ink);
+  }
+  .admin-gate h3 { font-family: var(--display); font-size: 28px; margin-bottom: 8px; text-transform: uppercase; }
+  .admin-gate input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 2px solid var(--ink);
+    border-radius: 6px;
+    font-family: var(--sans);
+    font-size: 14px;
+    margin: 16px 0 12px;
+  }
+  .admin-gate .err { color: var(--pop-deep); font-size: 12px; min-height: 16px; font-weight: 600; }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.in { opacity: 1; transform: translateY(0); }
+
+  /* Confetti pieces */
+  .confetti {
+    position: fixed;
+    top: -10px;
+    width: 10px;
+    height: 14px;
+    z-index: 1000;
+    pointer-events: none;
+    animation: fall 2.6s linear forwards;
+  }
+  @keyframes fall {
+    to { transform: translateY(110vh) rotate(720deg); }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">L</span>
+      <span>LVTM Toastmasters</span>
+    </div>
+    <div class="topbar-right">
+      <span class="topbar-meta">Wednesday Nights</span>
+      <span class="live-dot">Elections Open</span>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <p class="hero-eyebrow"><span class="star">★</span> Officer Elections · Term 2026—27 <span class="star">★</span></p>
+
+    <h1 class="headline reveal">
+      <span class="line line-1">Step Up.</span>
+      <span class="line line-2">Speak Up.</span>
+      <span class="line line-3">L<span class="dot"></span>E<span class="dot"></span>A<span class="dot"></span>D.</span>
+    </h1>
+
+    <div class="sticker">
+      Nominations<br>are<br><span>open!</span>
+    </div>
+
+    <p class="lede reveal">
+      Seven roles. One year. A real shot at growing as a leader, sharpening your craft, and lifting the people sitting beside you every <strong>Wednesday night.</strong>
+    </p>
+    <div class="cta-row reveal">
+      <a href="#nominate" class="btn btn-primary">Nominate Yourself <span class="arrow">→</span></a>
+      <a href="#roles" class="btn btn-ghost">Explore the 7 Roles</a>
+    </div>
+  </section>
+</div>
+
+<!-- Marquee (full bleed) -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>Step Up</span><span class="star">★</span>
+    <span>Speak Up</span><span class="star">★</span>
+    <span>Lead</span><span class="star">★</span>
+    <span>Serve</span><span class="star">★</span>
+    <span>Grow</span><span class="star">★</span>
+    <span>Lift Others</span><span class="star">★</span>
+    <span>Build a Legacy</span><span class="star">★</span>
+    <span>Step Up</span><span class="star">★</span>
+    <span>Speak Up</span><span class="star">★</span>
+    <span>Lead</span><span class="star">★</span>
+    <span>Serve</span><span class="star">★</span>
+    <span>Grow</span><span class="star">★</span>
+    <span>Lift Others</span><span class="star">★</span>
+    <span>Build a Legacy</span><span class="star">★</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- Why serve -->
+  <section class="why">
+    <p class="section-eyebrow">The Invitation</p>
+    <h2 class="section-title">Why <em>nominate</em> yourself?</h2>
+    <p class="lede" style="font-size:18px; max-width:700px; margin-bottom:0;">
+      The exec committee is the spine of any great club. The members who stepped into these roles before you are the reason your icebreaker had an audience. Now it's your turn to pass that gift forward.
+    </p>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="num">01</div>
+        <h3>An Act of Service</h3>
+        <p>Every speech you've ever given was made possible by someone behind the scenes. This is your chance to be that someone — for the next set of nervous, hopeful members walking through the door.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="num">02</div>
+        <h3>Leadership, Lived</h3>
+        <p>You'll plan, persuade, delegate, recover from missteps, and run real meetings with real stakes. No simulation. The Pathways Dynamic Leadership credit is just a bonus.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="num">03</div>
+        <h3>Lift Others, Rise Together</h3>
+        <p>Officers don't just hold roles — they hold space for people to grow. Helping a new member nail their Icebreaker is a feeling no promotion at work can match.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roles -->
+  <section id="roles">
+    <div class="roles-intro">
+      <div>
+        <p class="section-eyebrow">The Seven</p>
+        <h2 class="section-title">The Roles. <em>The Real Story.</em></h2>
+      </div>
+      <p>
+        Tap any role to see what it actually involves day-to-day, and what you'll walk away with. <strong>You can nominate for more than one</strong> — the committee will work with you on the right fit.
+      </p>
+    </div>
+
+    <div class="role-grid">
+
+      <!-- President -->
+      <div class="role">
+        <div class="role-num">01</div>
+        <div class="role-head">
+          <div class="role-rank">Lead Officer</div>
+          <div class="role-title">President</div>
+          <p class="role-tagline">The captain of the ship.</p>
+          <p class="role-summary">Owns the overall success of the club — the vision-setter, the encourager, the one who closes every meeting with energy.</p>
+        </div>
+        <div class="role-details">
+          <div class="role-details-inner">
+            <h4>What you'll actually do</h4>
+            <ul>
+              <li>Hold regular Executive Committee meetings to plan and monitor club progress</li>
+              <li>Support every other officer in delivering on their goals</li>
+              <li>Represent LVTM at Area, Division and District meetings</li>
+              <li>Open or close club meetings with warmth and clarity</li>
+            </ul>
+            <h4>Best fit if you</h4>
+            <ul>
+              <li>Want to practise vision-setting and people leadership at scale</li>
+              <li>Are energised by helping others succeed more than the spotlight</li>
+            </ul>
+          </div>
+        </div>
+        <span class="role-toggle">Read more <span class="plus">+</span></span>
+      </div>
+
+      <!-- VP Education -->
+      <div class="role">
+        <div class="role-num">02</div>
+        <div class="role-head">
+          <div class="role-rank">Second-in-Command</div>
+          <div class="role-title">VP Education</div>
+          <p class="role-tagline">The architect of the meeting.</p>
+          <p class="role-summary">The most hands-on programming role — designs the meetings, schedules speakers, drives the Club Success Plan.</p>
+        </div>
+        <div class="role-details">
+          <div class="role-details-inner">
+            <h4>What you'll actually do</h4>
+            <ul>
+              <li>Plan the current meeting, the next two, and long-range programming</li>
+              <li>Lead preparation of the Club Success Plan and monitor progress</li>
+              <li>Pair members with speech projects, evaluators, and Pathways guidance</li>
+              <li>Step in for the President when needed (you're #2)</li>
+            </ul>
+            <h4>Best fit if you</h4>
+            <ul>
+              <li>Love planning, scheduling, and the puzzle of fitting people to growth</li>
+              <li>Want the deepest education-pathway exposure of any role</li>
+            </ul>
+          </div>
+        </div>
+        <span class="role-toggle">Read more <span class="plus">+</span></span>
+      </div>
+
+      <!-- VP Membership -->
+      <div class="role">
+        <div class="role-num">03</div>
+        <div class="role-head">
+          <div class="role-rank">Growth Officer</div>
+          <div class="role-title">VP Membership</div>
+          <p class="role-tagline">The first friendly face.</p>
+          <p class="role-summary">Builds and protects the lifeblood of the club — new members. The warm welcomer and the long-term recruiter.</p>
+        </div>
+        <div class="role-details">
+          <div class="role-details-inner">
+            <h4>What you'll actually do</h4>
+            <ul>
+              <li>Develop and run a recruiting strategy for new members</li>
+              <li>Greet visitors at the start of every meeting and invite them to join at the end</li>
+              <li>Help applicants complete their Membership Application</li>
+              <li>Send applications and fees to Toastmasters International promptly</li>
+            </ul>
+            <h4>Best fit if you</h4>
+            <ul>
+              <li>Are naturally welcoming and enjoy meeting new people</li>
+              <li>Want to practise the art of the soft, sincere ask</li>
+            </ul>
+          </div>
+        </div>
+        <span class="role-toggle">Read more <span class="plus">+</span></span>
+      </div>
+
+      <!-- VP PR -->
+      <div class="role">
+        <div class="role-num">04</div>
+        <div class="role-head">
+          <div class="role-rank">Storyteller</div>
+          <div class="role-title">VP Public Relations</div>
+          <p class="role-tagline">The voice of the club, outside the room.</p>
+          <p class="role-summary">Tells the LVTM story to the wider world — through the website, social, newsletters, and community presence.</p>
+        </div>
+        <div class="role-details">
+          <div class="role-details-inner">
+            <h4>What you'll actually do</h4>
+            <ul>
+              <li>Set up and maintain the club website</li>
+              <li>Publicise club activities in the local community</li>
+              <li>Produce a regular club newsletter</li>
+              <li>Drive social presence (LinkedIn, Instagram, WhatsApp comms)</li>
+            </ul>
+            <h4>Best fit if you</h4>
+            <ul>
+              <li>Enjoy writing, design, or social media</li>
+              <li>Want a tangible portfolio of comms work by year's end</li>
+            </ul>
+          </div>
+        </div>
+        <span class="role-toggle">Read more <span class="plus">+</span></span>
+      </div>
+
+      <!-- Treasurer -->
+      <div class="role">
+        <div class="role-num">05</div>
+        <div class="role-head">
+          <div class="role-rank">Finance</div>
+          <div class="role-title">Treasurer</div>
+          <p class="role-tagline">The steward of the club's resources.</p>
+          <p class="role-summary">Keeps the books clean, the dues collected, and the budget healthy. A quiet, deeply trusted role.</p>
+        </div>
+        <div class="role-details">
+          <div class="role-details-inner">
+            <h4>What you'll actually do</h4>
+            <ul>
+              <li>Bill and collect semi-annual fees from members</li>
+              <li>Bank money received promptly</li>
+              <li>Pay accounts as authorised by the Executive or President</li>
+              <li>Keep accurate books and prepare the budget for the coming year</li>
+            </ul>
+            <h4>Best fit if you</h4>
+            <ul>
+              <li>Are organised, careful, and good with numbers</li>
+              <li>Want a real-world finance/governance line on your résumé</li>
+            </ul>
+          </div>
+        </div>
+        <span class="role-toggle">Read more <span class="plus">+</span></span>
+      </div>
+
+      <!-- Secretary -->
+      <div class="role">
+        <div class="role-num">06</div>
+        <div class="role-head">
+          <div class="role-rank">Records</div>
+          <div class="role-title">Secretary</div>
+          <p class="role-tagline">The memory of the club.</p>
+          <p class="role-summary">Holds the institutional memory — minutes, registers, decisions, the website. A great first officer role.</p>
+        </div>
+        <div class="role-details">
+          <div class="role-details-inner">
+            <h4>What you'll actually do</h4>
+            <ul>
+              <li>Keep minutes of club and Executive Committee meetings</li>
+              <li>Help maintain and develop the club's website</li>
+              <li>Maintain a register of club assets</li>
+            </ul>
+            <h4>Best fit if you</h4>
+            <ul>
+              <li>Are detail-oriented and good at synthesising discussions</li>
+              <li>Are newer to the club and want a focused, well-defined first role</li>
+            </ul>
+          </div>
+        </div>
+        <span class="role-toggle">Read more <span class="plus">+</span></span>
+      </div>
+
+      <!-- Sergeant at Arms -->
+      <div class="role">
+        <div class="role-num">07</div>
+        <div class="role-head">
+          <div class="role-rank">Hospitality</div>
+          <div class="role-title">Sergeant at Arms</div>
+          <p class="role-tagline">The one who makes the meeting feel like home.</p>
+          <p class="role-summary">First to arrive, last to leave — sets up the room, opens the meeting, creates the container everything else happens inside.</p>
+        </div>
+        <div class="role-details">
+          <div class="role-details-inner">
+            <h4>What you'll actually do</h4>
+            <ul>
+              <li>Supervise setting up the meeting room before each meeting</li>
+              <li>Supervise pack-down after each meeting</li>
+              <li>Open the meeting and hand over to the Toastmaster of the day</li>
+            </ul>
+            <h4>Best fit if you</h4>
+            <ul>
+              <li>Are reliable, hands-on, and enjoy creating a great atmosphere</li>
+              <li>Want a role that practises confident opening and stage presence</li>
+            </ul>
+          </div>
+        </div>
+        <span class="role-toggle">Read more <span class="plus">+</span></span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Eligibility -->
+  <section style="padding-top:30px;">
+    <div class="eligibility">
+      <div class="eligibility-num">
+        6
+        <span class="small">MONTHS</span>
+      </div>
+      <div>
+        <h3>That's all you need.</h3>
+        <p>To stand for any role, you should have been an active LVTM member for at least <strong>6 months</strong>. If you're close to that mark or unsure, just nominate anyway — we'll confirm together. <strong>No gatekeeping.</strong></p>
+      </div>
+      <a href="#nominate" class="btn btn-primary">I'm Ready <span class="arrow">→</span></a>
+    </div>
+  </section>
+</div>
+
+  <!-- Nomination form -->
+  <section id="nominate" class="form-section">
+    <div class="form-wrap">
+      <div class="form-stamp">★ You're Invited ★</div>
+      <p class="section-eyebrow">Self-Nomination</p>
+      <h2>Put your <em>name</em> forward.</h2>
+      <p class="intro">Takes about 2 minutes. Your response goes directly to the elections coordinator — nothing is shared publicly until the slate is announced.</p>
+
+      <form id="nomForm">
+        <div class="field">
+          <label>Full name <span class="req">*</span></label>
+          <input type="text" name="name" required autocomplete="name" />
+        </div>
+
+        <div class="field">
+          <label>Email <span class="req">*</span></label>
+          <input type="email" name="email" required autocomplete="email" />
+        </div>
+
+        <div class="field">
+          <label>WhatsApp / Phone</label>
+          <input type="text" name="phone" autocomplete="tel" />
+        </div>
+
+        <div class="field">
+          <label>Months as an LVTM member <span class="req">*</span></label>
+          <select name="tenure" required>
+            <option value="">Select one…</option>
+            <option value="<6">Less than 6 months</option>
+            <option value="6-11">6 – 11 months</option>
+            <option value="12-23">1 – 2 years</option>
+            <option value="2+">2+ years</option>
+          </select>
+          <div class="hint" style="margin-top:6px;">Minimum 6 months to be eligible — but please nominate even if you're close, we'll work it out together.</div>
+        </div>
+
+        <div class="field">
+          <label>Role(s) you'd like to be considered for <span class="req">*</span></label>
+          <div class="hint">Pick one or more. Listing your top choice first is helpful.</div>
+          <div class="role-checks" id="roleChecks">
+            <label class="role-check"><input type="checkbox" name="roles" value="President"><span>President</span></label>
+            <label class="role-check"><input type="checkbox" name="roles" value="VP Education"><span>VP Education</span></label>
+            <label class="role-check"><input type="checkbox" name="roles" value="VP Membership"><span>VP Membership</span></label>
+            <label class="role-check"><input type="checkbox" name="roles" value="VP Public Relations"><span>VP Public Relations</span></label>
+            <label class="role-check"><input type="checkbox" name="roles" value="Treasurer"><span>Treasurer</span></label>
+            <label class="role-check"><input type="checkbox" name="roles" value="Secretary"><span>Secretary</span></label>
+            <label class="role-check"><input type="checkbox" name="roles" value="Sergeant at Arms"><span>Sergeant at Arms</span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>What draws you towards this role? (3–4 sentences)</label>
+          <textarea name="why" placeholder="What pulled you toward it? What do you hope to learn or contribute?"></textarea>
+        </div>
+
+        <div class="field">
+          <label>Anything we should know? (optional)</label>
+          <textarea name="notes" placeholder="Constraints, travel plans, role-specific questions, or someone you'd like to nominate alongside you."></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Submit Nomination <span class="arrow">→</span></button>
+          <p class="privacy">Only the elections coordinator sees this until the slate is announced. You can withdraw or amend at any time.</p>
+        </div>
+      </form>
+
+      <div class="success" id="successPanel">
+        <div class="success-mark">✓</div>
+        <h3>Brave move.</h3>
+        <p>Your nomination has been recorded. The elections coordinator will be in touch within 48 hours to confirm next steps.</p>
+        <button class="btn btn-ghost" style="margin-top:24px;" onclick="resetForm()">Submit another nomination</button>
+      </div>
+    </div>
+  </section>
+
+<div class="container">
+  <footer>
+    <div class="footer-quote">
+      All good things in life are on the other side of your fears.
+    </div>
+    <div>
+      LVTM Toastmasters · Officer Elections 2026—27 · Wednesday Nights
+    </div>
+  </footer>
+</div>
+
+<button class="admin-fab" id="adminFab" title="Admin">A</button>
+<div class="admin-modal" id="adminModal">
+  <div id="adminContent"></div>
+</div>
+
+<script>
+  // Role accordion
+  document.querySelectorAll('.role').forEach(r => {
+    r.addEventListener('click', () => r.classList.toggle('open'));
+  });
+
+  // Role checkbox visual
+  document.querySelectorAll('.role-check').forEach(rc => {
+    const input = rc.querySelector('input');
+    input.addEventListener('change', () => {
+      rc.classList.toggle('selected', input.checked);
+    });
+  });
+
+  // Stagger reveal on load
+  window.addEventListener('load', () => {
+    document.querySelectorAll('.reveal').forEach((el, i) => {
+      setTimeout(() => el.classList.add('in'), 120 * i);
+    });
+  });
+
+  // Confetti on submit
+  function confetti() {
+    const colors = ['#ff5b3a', '#b8924a', '#7a1f2b', '#d9b771', '#1a1410'];
+    for (let i = 0; i < 60; i++) {
+      const c = document.createElement('div');
+      c.className = 'confetti';
+      c.style.left = Math.random() * 100 + 'vw';
+      c.style.background = colors[Math.floor(Math.random() * colors.length)];
+      c.style.animationDelay = (Math.random() * 0.6) + 's';
+      c.style.animationDuration = (2 + Math.random() * 1.5) + 's';
+      c.style.transform = `rotate(${Math.random() * 360}deg)`;
+      document.body.appendChild(c);
+      setTimeout(() => c.remove(), 4000);
+    }
+  }
+
+  // Form submission
+  const form = document.getElementById('nomForm');
+  const successPanel = document.getElementById('successPanel');
+
+  // Formspree endpoint — every submission emails the coordinator
+  const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mzdojrzj';
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const fd = new FormData(form);
+    const roles = fd.getAll('roles');
+    if (roles.length === 0) {
+      alert('Please select at least one role you would like to be considered for.');
+      return;
+    }
+    const submission = {
+      id: Date.now() + '-' + Math.random().toString(36).slice(2, 8),
+      name: fd.get('name'),
+      email: fd.get('email'),
+      phone: fd.get('phone') || '',
+      tenure: fd.get('tenure'),
+      roles: roles,
+      why: fd.get('why') || '',
+      notes: fd.get('notes') || '',
+      submittedAt: new Date().toISOString()
+    };
+    const submitBtn = form.querySelector('button[type="submit"]');
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = 'Sending…';
+
+    // Local backup for the admin panel (safety net)
+    try {
+      if (window.storage && typeof window.storage.set === 'function') {
+        await window.storage.set('nomination:' + submission.id, JSON.stringify(submission), true);
+      } else {
+        window.__nominations = window.__nominations || [];
+        window.__nominations.push(submission);
+      }
+    } catch (err) {
+      console.warn('Local backup failed:', err);
+    }
+
+    // Send to Formspree (fires the email to your inbox + Gmail forward)
+    try {
+      const payload = {
+        'Name': submission.name,
+        'Email': submission.email,
+        'Phone / WhatsApp': submission.phone,
+        'Tenure as LVTM member': submission.tenure,
+        'Roles of interest': submission.roles.join('  |  '),
+        'What draws them to the role': submission.why,
+        'Other notes': submission.notes,
+        '_subject': 'New LVTM Nomination — ' + submission.name,
+        '_replyto': submission.email
+      };
+      const res = await fetch(FORMSPREE_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify(payload)
+      });
+      if (!res.ok) {
+        const errData = await res.json().catch(() => ({}));
+        console.error('Formspree error:', errData);
+        throw new Error('Submission failed');
+      }
+      form.style.display = 'none';
+      successPanel.classList.add('show');
+      confetti();
+      window.scrollTo({ top: successPanel.getBoundingClientRect().top + window.scrollY - 100, behavior: 'smooth' });
+    } catch (err) {
+      console.error(err);
+      alert('Sorry — there was a problem sending your nomination. Please try again in a moment, or message the elections coordinator directly on WhatsApp.');
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = 'Submit Nomination →';
+    }
+  });
+
+  function resetForm() {
+    form.reset();
+    document.querySelectorAll('.role-check.selected').forEach(rc => rc.classList.remove('selected'));
+    form.style.display = 'block';
+    successPanel.classList.remove('show');
+    const submitBtn = form.querySelector('button[type="submit"]');
+    submitBtn.disabled = false;
+    submitBtn.innerHTML = 'Submit Nomination →';
+    window.scrollTo({ top: form.getBoundingClientRect().top + window.scrollY - 100, behavior: 'smooth' });
+  }
+
+  // Admin
+  const ADMIN_PASS = 'lvtm2026'; // ← change this before sharing
+  const adminFab = document.getElementById('adminFab');
+  const adminModal = document.getElementById('adminModal');
+  const adminContent = document.getElementById('adminContent');
+  let isAuthed = false;
+
+  adminFab.addEventListener('click', () => openAdmin());
+  if (location.hash === '#admin') openAdmin();
+
+  function openAdmin() {
+    adminModal.classList.add('show');
+    if (!isAuthed) {
+      adminContent.innerHTML = `
+        <div class="admin-gate">
+          <h3>Coordinator Access</h3>
+          <p style="font-size:13px;color:var(--ink-soft);">Enter the passphrase to view nominations.</p>
+          <input type="password" id="adminPass" placeholder="Passphrase" />
+          <div class="err" id="adminErr"></div>
+          <button class="btn btn-primary" id="adminLogin" style="width:100%;justify-content:center;">Unlock</button>
+          <button class="btn btn-ghost" style="width:100%;justify-content:center;margin-top:8px;" onclick="closeAdmin()">Cancel</button>
+        </div>
+      `;
+      document.getElementById('adminLogin').addEventListener('click', tryLogin);
+      document.getElementById('adminPass').addEventListener('keydown', e => { if (e.key === 'Enter') tryLogin(); });
+      setTimeout(() => document.getElementById('adminPass').focus(), 50);
+    } else {
+      renderNominations();
+    }
+  }
+
+  function tryLogin() {
+    const v = document.getElementById('adminPass').value;
+    if (v === ADMIN_PASS) {
+      isAuthed = true;
+      renderNominations();
+    } else {
+      document.getElementById('adminErr').textContent = 'Incorrect passphrase.';
+    }
+  }
+
+  window.closeAdmin = function() {
+    adminModal.classList.remove('show');
+  };
+
+  async function renderNominations() {
+    adminContent.innerHTML = `<div class="admin-card"><h2>Nominations · 2026—27</h2><p class="muted">Loading…</p></div>`;
+    let noms = [];
+    try {
+      if (window.storage && typeof window.storage.list === 'function') {
+        const res = await window.storage.list('nomination:', true);
+        const keys = (res && res.keys) || [];
+        for (const k of keys) {
+          try {
+            const r = await window.storage.get(k, true);
+            if (r && r.value) noms.push(JSON.parse(r.value));
+          } catch (e) {}
+        }
+      } else {
+        noms = window.__nominations || [];
+      }
+    } catch (e) { console.error(e); }
+
+    noms.sort((a, b) => new Date(b.submittedAt) - new Date(a.submittedAt));
+
+    const card = document.createElement('div');
+    card.className = 'admin-card';
+    card.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;">
+        <div>
+          <h2>Nominations · 2026—27</h2>
+          <p class="muted">${noms.length} ${noms.length === 1 ? 'nomination' : 'nominations'} received</p>
+        </div>
+        <button class="btn btn-ghost" onclick="closeAdmin()" style="padding:8px 14px;font-size:13px;box-shadow:2px 2px 0 var(--ink);">Close</button>
+      </div>
+      <div class="admin-toolbar">
+        <button class="btn btn-primary" id="exportCsv">Export CSV</button>
+        <button class="btn btn-ghost" id="copyEmails">Copy all emails</button>
+        <button class="btn btn-ghost" id="refreshList">Refresh</button>
+      </div>
+      <div class="nom-list" id="nomList"></div>
+    `;
+    adminContent.innerHTML = '';
+    adminContent.appendChild(card);
+
+    const list = document.getElementById('nomList');
+    if (noms.length === 0) {
+      list.innerHTML = `<div class="admin-empty">No nominations yet — share the link and they'll start rolling in.</div>`;
+    } else {
+      list.innerHTML = noms.map(n => `
+        <div class="nom" data-id="${n.id}">
+          <div class="nom-head">
+            <div>
+              <div class="nom-name">${escapeHtml(n.name)}</div>
+              <div class="nom-meta">${escapeHtml(n.email)} ${n.phone ? '· ' + escapeHtml(n.phone) : ''}</div>
+            </div>
+            <div class="nom-meta">${new Date(n.submittedAt).toLocaleString()}</div>
+          </div>
+          <div class="nom-roles">
+            ${n.roles.map(r => `<span class="nom-role-tag">${escapeHtml(r)}</span>`).join('')}
+          </div>
+          <div class="nom-row"><strong>Tenure:</strong> ${escapeHtml(n.tenure)}</div>
+          ${n.why ? `<div class="nom-row"><strong>Why:</strong></div><p>${escapeHtml(n.why)}</p>` : ''}
+          ${n.notes ? `<div class="nom-row"><strong>Notes:</strong></div><p>${escapeHtml(n.notes)}</p>` : ''}
+          <button class="nom-delete" data-del="${n.id}">Delete</button>
+        </div>
+      `).join('');
+
+      list.querySelectorAll('[data-del]').forEach(b => {
+        b.addEventListener('click', async () => {
+          if (!confirm('Delete this nomination?')) return;
+          const id = b.getAttribute('data-del');
+          try {
+            if (window.storage) await window.storage.delete('nomination:' + id, true);
+          } catch(e){}
+          renderNominations();
+        });
+      });
+    }
+
+    document.getElementById('exportCsv').addEventListener('click', () => exportCsv(noms));
+    document.getElementById('copyEmails').addEventListener('click', () => {
+      const emails = noms.map(n => n.email).filter(Boolean).join(', ');
+      navigator.clipboard.writeText(emails);
+      alert('Copied ' + noms.length + ' emails to clipboard.');
+    });
+    document.getElementById('refreshList').addEventListener('click', renderNominations);
+  }
+
+  function escapeHtml(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function exportCsv(noms) {
+    const headers = ['Submitted', 'Name', 'Email', 'Phone', 'Tenure', 'Roles', 'Why', 'Notes'];
+    const rows = noms.map(n => [
+      n.submittedAt, n.name, n.email, n.phone, n.tenure,
+      n.roles.join(' | '), (n.why || '').replace(/\n/g, ' '), (n.notes || '').replace(/\n/g, ' ')
+    ]);
+    const csv = [headers, ...rows].map(r =>
+      r.map(c => `"${String(c == null ? '' : c).replace(/"/g, '""')}"`).join(',')
+    ).join('\n');
+    const blob = new Blob([csv], { type: 'text/csv' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `lvtm-nominations-${new Date().toISOString().slice(0,10)}.csv`;
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  adminModal.addEventListener('click', (e) => {
+    if (e.target === adminModal) closeAdmin();
+  });
+</script>
+
+</body>
+</html>
